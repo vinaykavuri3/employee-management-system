@@ -1,0 +1,4 @@
+- [x] Add MockService fallback for `updateEmployee` in `src/services/EmployeeService.js`
+- [x] Add MockService fallback for `deleteEmployee` in `src/services/EmployeeService.js`
+- [x] Verify localStorage persistence works when backend is unavailable
+- [ ] Re-check related UI flows in `src/components/EmployeeList.js`
